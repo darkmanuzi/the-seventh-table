@@ -4,24 +4,24 @@
   <meta name="google" content="notranslate">
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>The Seventh Table — Luxury Dining Soundtracks</title>
-  <meta name="description" content="The Seventh Table creates luxury dining soundtracks — a growing collection of Reservations inspired by unforgettable destinations." />
+  <title>The Seventh Table — Christmas at the Table</title>
+  <meta name="description" content="Your Christmas table is ready. Discover the Christmas Edition: twelve soundtracks for candlelit dinners, good company and festive evenings around the world." />
   <meta property="og:title" content="The Seventh Table" />
-  <meta property="og:description" content="Luxury Dining Soundtracks. Every Reservation is a destination." />
+  <meta property="og:description" content="Your Christmas table is ready. Twelve festive soundtracks, ten destinations and a little Christmas magic around the world." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://the-seventh-table.com/" />
-  <meta property="og:image" content="https://the-seventh-table.com/assets/hero.jpg" />
+  <meta property="og:image" content="https://the-seventh-table.com/assets/christmas-edition.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="The Seventh Table" />
-  <meta name="twitter:description" content="Luxury Dining Soundtracks. Every Reservation is a destination." />
-  <meta name="twitter:image" content="https://the-seventh-table.com/assets/hero.jpg" />
+  <meta name="twitter:description" content="Your Christmas table is ready. Twelve festive soundtracks, ten destinations and a little Christmas magic around the world." />
+  <meta name="twitter:image" content="https://the-seventh-table.com/assets/christmas-edition.jpg" />
   <meta property="og:url" content="https://the-seventh-table.com/" />
-  <meta property="og:image" content="https://the-seventh-table.com/assets/hero.jpg" />
-  <meta property="og:image:alt" content="An elegant candlelit table at night — The Seventh Table" />
+  <meta property="og:image" content="https://the-seventh-table.com/assets/christmas-edition.jpg" />
+  <meta property="og:image:alt" content="The Seventh Table — Christmas Edition" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="The Seventh Table" />
-  <meta name="twitter:description" content="Luxury Dining Soundtracks. Every Reservation is a destination." />
-  <meta name="twitter:image" content="https://the-seventh-table.com/assets/hero.jpg" />
+  <meta name="twitter:description" content="Your Christmas table is ready. Twelve festive soundtracks, ten destinations and a little Christmas magic around the world." />
+  <meta name="twitter:image" content="https://the-seventh-table.com/assets/christmas-edition.jpg" />
   <meta name="theme-color" content="#090909" />
   <link rel="canonical" href="https://the-seventh-table.com/" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -37,28 +37,30 @@
   }
   </script>
   <link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=26.1" />
+  <link rel="stylesheet" href="styles.css?v=27.0" />
 </head>
-<body>
+<body class="seasonal-home">
   <div class="page-curtain" id="pageCurtain" aria-hidden="true"></div>
   <div class="service-bar" role="status" aria-label="Current service status">
     <span class="service-dot" aria-hidden="true"></span>
-    <span><strong>Now serving:</strong> Reservation I–X</span>
-    <a href="#reservations">View the collection</a>
+    <span><strong>Now serving:</strong> Christmas Edition · Reservation I–X</span>
+    <a href="#christmas">Discover the Christmas Edition</a>
   </div>
   <div class="noise" aria-hidden="true"></div>
   <div id="welcome" class="welcome">
     <div class="welcome-card">
       <img class="welcome-mark" src="assets/signature-vii-prestige.svg" alt="The Signature VII">
       <p>Welcome.</p>
-      <h2>Your table is ready.</h2>
+      <h2>Your Christmas table is ready.</h2>
       <button id="enterSite">Enter</button>
     </div>
   </div>
 
   <header class="site-header">
     <a class="brand brand-with-mark" href="#top"><img src="assets/signature-vii-ui.svg" alt=""><span>THE SEVENTH TABLE</span></a>
-    <nav aria-label="Main navigation">
+    <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a class="seasonal-nav" href="#christmas">Christmas</a>
       <a href="#house">The House</a>
       <a href="#reservations">Reservations</a>
       <a href="#signature-circle">Signature Circle</a>
@@ -80,9 +82,27 @@
         <p class="eyebrow">Luxury Dining Soundtracks</p>
         <h1>THE SEVENTH TABLE</h1>
         <p class="hero-line">Every Reservation is a destination.</p>
-        <a class="button primary" href="#house">Enter The House</a>
+        <p class="seasonal-hero-note">Your Christmas table is ready.</p>
+        <div class="seasonal-hero-actions"><a class="button primary" href="#christmas">Discover the Christmas Edition</a><a class="seasonal-atlas-link" href="#world">A little Christmas magic →</a></div>
       </div>
       <div class="discover">Discover</div>
+    </section>
+
+    <section class="christmas-reservation section-reveal" id="christmas" aria-labelledby="christmas-title">
+      <div class="christmas-reservation-inner">
+        <div class="christmas-artwork"><a href="https://distrokid.com/hyperfollow/theseventhtable/christmas-edition" target="_blank" rel="noopener noreferrer" aria-label="Listen to the Christmas Edition"><img src="assets/christmas-edition.jpg" alt="The Seventh Table — Christmas Edition album cover" width="1000" height="1000" loading="lazy" /></a><span class="christmas-artwork-caption">THE SEVENTH TABLE · CHRISTMAS EDITION</span></div>
+        <div class="christmas-reservation-copy">
+          <div class="section-kicker">A Seasonal Reservation</div>
+          <p class="christmas-available">Now serving · Christmas 2026</p>
+          <h2 id="christmas-title">Christmas at<br>The Seventh Table.</h2>
+          <p class="christmas-lead">Twelve soundtracks for candlelit dinners, long conversations and the quiet joy of being together.</p>
+          <p class="christmas-wish">May every table be a place of warmth, peace and good company.</p>
+          <div class="christmas-album-facts"><span>12 tracks</span><span>54 minutes</span><span>Released 13 November 2026</span></div>
+          <div class="christmas-listen"><a class="button primary" href="https://distrokid.com/hyperfollow/theseventhtable/christmas-edition" target="_blank" rel="noopener noreferrer">Listen to the Christmas Edition →</a><a class="text-link" href="#world">Follow the Christmas journey →</a></div>
+          <div class="christmas-platforms" aria-label="Choose a music platform"><a href="https://open.spotify.com/album/3kWh3HLZ55eDLF77EMvTuB" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a href="https://music.apple.com/de/album/christmas-edition/6826460134" target="_blank" rel="noopener noreferrer">Apple Music ↗</a></div>
+          <details class="christmas-tracklist"><summary>The twelve moments of Christmas</summary><ol><li><span>01</span><a href="https://music.apple.com/de/album/your-christmas-table-is-ready/6826460134?i=6826460135&amp;uo=4" target="_blank" rel="noopener noreferrer">Your Christmas Table Is Ready</a><time>4:49</time></li><li><span>02</span><a href="https://music.apple.com/de/album/champagne-snowflakes/6826460134?i=6826460136&amp;uo=4" target="_blank" rel="noopener noreferrer">Champagne &amp; Snowflakes</a><time>4:19</time></li><li><span>03</span><a href="https://music.apple.com/de/album/a-seat-by-the-fire/6826460134?i=6826460137&amp;uo=4" target="_blank" rel="noopener noreferrer">A Seat by the Fire</a><time>4:34</time></li><li><span>04</span><a href="https://music.apple.com/de/album/the-golden-table/6826460134?i=6826460138&amp;uo=4" target="_blank" rel="noopener noreferrer">The Golden Table</a><time>4:39</time></li><li><span>05</span><a href="https://music.apple.com/de/album/december-in-velvet/6826460134?i=6826460139&amp;uo=4" target="_blank" rel="noopener noreferrer">December in Velvet</a><time>4:29</time></li><li><span>06</span><a href="https://music.apple.com/de/album/a-toast-to-togetherness/6826460134?i=6826460140&amp;uo=4" target="_blank" rel="noopener noreferrer">A Toast to Togetherness</a><time>4:14</time></li><li><span>07</span><a href="https://music.apple.com/de/album/under-the-mistletoe/6826460134?i=6826460141&amp;uo=4" target="_blank" rel="noopener noreferrer">Under the Mistletoe</a><time>4:24</time></li><li><span>08</span><a href="https://music.apple.com/de/album/the-christmas-supper/6826460134?i=6826460142&amp;uo=4" target="_blank" rel="noopener noreferrer">The Christmas Supper</a><time>4:49</time></li><li><span>09</span><a href="https://music.apple.com/de/album/cinnamon-after-midnight/6826460134?i=6826460143&amp;uo=4" target="_blank" rel="noopener noreferrer">Cinnamon After Midnight</a><time>4:09</time></li><li><span>10</span><a href="https://music.apple.com/de/album/sweet-december/6826460134?i=6826460144&amp;uo=4" target="_blank" rel="noopener noreferrer">Sweet December</a><time>4:19</time></li><li><span>11</span><a href="https://music.apple.com/de/album/one-more-glass/6826460134?i=6826460145&amp;uo=4" target="_blank" rel="noopener noreferrer">One More Glass</a><time>4:29</time></li><li><span>12</span><a href="https://music.apple.com/de/album/until-the-candles-fade/6826460134?i=6826460146&amp;uo=4" target="_blank" rel="noopener noreferrer">Until the Candles Fade</a><time>4:59</time></li></ol></details>
+        </div>
+      </div>
     </section>
 
     <section id="house" class="journey house-section section-reveal">
@@ -141,8 +161,8 @@
     <section class="collection-progress section-reveal" aria-label="The Reservation Collection progress">
       <div class="collection-progress-copy">
         <div class="section-kicker">The Collection</div>
-        <h2><span id="collectionLiveCount">5</span> of 10 Reservations are now being served.</h2>
-        <p id="collectionProgressText">The journey continues with Reservation VI — Kyoto Garden.</p>
+        <h2><span id="collectionLiveCount">10</span> of 10 Reservations are now being served.</h2>
+        <p id="collectionProgressText">The complete first collection is now being served.</p>
       </div>
       <div class="collection-track" id="collectionTrack"></div>
     </section>
@@ -197,11 +217,12 @@
       <div class="world-intro">
         <div>
           <div class="section-kicker">The Reservation Atlas</div>
-          <h2>Ten destinations.<br>One living atlas.</h2>
+          <h2>Ten destinations.<br>A little Christmas magic.</h2>
         </div>
-        <p>A living atlas of the cities, courtyards and evenings that shaped the collection. Each golden point marks a Reservation and the atmosphere behind it.</p>
+        <p>A living atlas of the places behind the music. This season, a golden sleigh carries a little Christmas magic around the world. Explore a destination, then take a seat.</p>
       </div>
 
+      <div class="christmas-atlas-controls"><span>Christmas around the world</span><button type="button" id="christmasFlightToggle" aria-pressed="false">Pause Santa’s flight</button></div>
       <div class="earth3d-shell" id="earth3dShell">
         <div class="earth3d-stars" aria-hidden="true"></div>
         <div class="earth3d-sun" aria-hidden="true"></div>
@@ -210,6 +231,8 @@
           <svg id="globeRouteLayer" class="globe-route-layer" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
             <path id="globeRoutePath"></path>
           </svg>
+          <svg id="christmasFlightLayer" class="christmas-flight-layer" aria-hidden="true" preserveAspectRatio="none"><path id="christmasFlightTrail"></path></svg>
+          <div id="christmasFlight" class="christmas-flight" aria-hidden="true"><img src="assets/christmas-sleigh.svg" alt="" width="260" height="100" /></div>
           <div id="globeMarkerLayer" class="globe-marker-layer"></div>
           <aside id="globeInfoCard" class="globe-info-card" aria-live="polite">
             <span id="globeInfoNumber">Reservation VII</span>
@@ -354,9 +377,10 @@
   </footer>
 
   <script src="assets/earth-texture-data.js?v=24.4"></script>
-  <script src="script.js?v=26.1" defer></script>
+  <script src="christmas.js?v=27.0" defer></script>
+  <script src="script.js?v=27.0" defer></script>
   <script src="forms-direct.js?v=25.0" defer></script>
-  <script src="i18n.js?v=26.1" defer></script>
+  <script src="i18n.js?v=27.0" defer></script>
   <script src="identity-callback-redirect.js?v=1" defer></script>
 </body>
 </html>

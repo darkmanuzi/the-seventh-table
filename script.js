@@ -641,6 +641,7 @@ if ('IntersectionObserver' in window && sections.length) {
     gl.drawElements(gl.TRIANGLES,indices.length,gl.UNSIGNED_SHORT,0);
 
     const scale = (size.height * 0.5) / Math.tan(38*Math.PI/360);
+    window.TST_CHRISTMAS_FLIGHT?.render({dt,rot,size,scale,dragging});
     markerElements.forEach(({data,element}) => {
       const p = transformPoint(data.lat,data.lon,rot);
       const cameraZ = 3.05 - p.z;

@@ -1010,3 +1010,67 @@ img{height:auto}
   .signature-preview-track>b{display:none}
   .signature-preview-track strong{font-size:16px}
 }
+
+/* Christmas 2026 — a seasonal invitation from The House */
+.seasonal-nav{color:var(--gold)!important}
+.seasonal-hero-note{margin:16px 0 28px;color:#e8d8b7;font:italic 21px/1.5 Georgia,serif;letter-spacing:.02em}
+.seasonal-hero-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:25px}
+.seasonal-atlas-link{font-size:10px;letter-spacing:.1em;text-decoration:none;color:#d1bf9e;border-bottom:1px solid #c7a86d66;padding:8px 0}
+.seasonal-atlas-link:hover{color:#fff0cd}
+.christmas-reservation{padding:112px 8vw;background:radial-gradient(ellipse at 25% 45%,#33281244,transparent 55%),linear-gradient(110deg,#0c0c0a,#13110d 65%,#0a0a09);border-top:1px solid #c7a86d2e;border-bottom:1px solid #c7a86d25;scroll-margin-top:130px}
+.christmas-reservation-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:7vw;align-items:center}
+.christmas-artwork{position:relative;padding:16px;border:1px solid #c7a86d44;background:#ffffff02}
+.christmas-artwork>a{display:block;transition:filter .35s}
+.christmas-artwork>a:hover{filter:brightness(1.08)}
+.christmas-artwork img{display:block;width:100%;height:auto;box-shadow:0 25px 70px #0006}
+.christmas-artwork-caption{display:block;margin:20px 0 5px;text-align:center;font-size:8px;letter-spacing:.24em;color:#ab9770;line-height:1.7}
+.christmas-available{margin:20px 0 0;color:#c7a86d;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.christmas-reservation-copy h2{font:400 clamp(38px,4.8vw,70px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:22px 0 28px}
+.christmas-lead{font-size:16px;line-height:1.9;color:#c4bbaa;max-width:560px;margin:0 0 21px}
+.christmas-wish{font:italic 21px/1.65 Georgia,serif;color:#e0d0b3;max-width:560px;margin:0 0 30px}
+.christmas-album-facts{display:flex;flex-wrap:wrap;gap:10px 18px;margin:28px 0;color:#9b8d76;font-size:9px;letter-spacing:.08em}
+.christmas-album-facts>span+span{padding-left:18px;border-left:1px solid #c7a86d40}
+.christmas-listen{display:flex;align-items:center;gap:23px;flex-wrap:wrap;margin:25px 0 22px}
+.christmas-listen .button{font-size:10px;line-height:1.7;letter-spacing:.13em;padding:16px 20px;text-align:center;background:#c7a86d;color:#100e09}
+.christmas-listen .button:hover{background:#e5ca96}
+.christmas-listen .text-link{font-size:10px;line-height:1.7;letter-spacing:.06em;white-space:normal}
+.christmas-platforms{display:flex;flex-wrap:wrap;gap:24px;margin-bottom:30px}
+.christmas-platforms a{color:#b1a58f;font-size:10px;letter-spacing:.05em;text-decoration:none;padding:6px 0;border-bottom:1px solid #c7a86d30}
+.christmas-platforms a:hover{color:#f0d99d}
+.christmas-tracklist{border-top:1px solid #c7a86d2c;padding-top:20px}
+.christmas-tracklist summary{color:#d3bd91;font-size:11px;letter-spacing:.06em;cursor:pointer;line-height:1.8}
+.christmas-tracklist ol{padding:18px 0 0;list-style:none;margin:0}
+.christmas-tracklist li{display:grid;grid-template-columns:25px minmax(0,1fr) 32px;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid #c7a86d16}
+.christmas-tracklist li>span{font-size:9px;color:#8a795b}
+.christmas-tracklist a{font-size:12px;color:#d3cbbb;text-decoration:none;line-height:1.6}
+.christmas-tracklist a:hover{color:#efd6a3}
+.christmas-tracklist time{font-size:10px;font-variant-numeric:tabular-nums;color:#938670;text-align:right}
+.christmas-atlas-controls{max-width:1500px;margin:0 auto 18px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.christmas-atlas-controls>span{color:#d1b77e;font:italic 19px/1.5 Georgia,serif}
+.christmas-atlas-controls button{background:#c7a86d09;border:1px solid #c7a86d50;color:#d4c3a1;cursor:pointer;padding:12px 16px;font-size:10px;letter-spacing:.06em;line-height:1.6}
+.christmas-atlas-controls button:hover{border-color:#e1c38b;color:#f3e0b9}
+.christmas-atlas-controls button[aria-pressed="true"]{background:#c7a86d20}
+.christmas-flight{position:absolute;left:0;top:0;width:130px;height:50px;z-index:7;pointer-events:none;color:#e2c58c;opacity:0;filter:drop-shadow(0 2px 5px #000c);will-change:transform;transition:opacity .35s}
+.christmas-flight img{display:block;width:100%;height:100%;object-fit:contain}
+.christmas-flight-layer{position:absolute;inset:0;width:100%;height:100%;z-index:6;pointer-events:none}
+.christmas-flight-layer path{fill:none;stroke:#d3b373;stroke-width:1;stroke-linecap:round;opacity:.4}
+.seasonal-home .no-webgl .earth3d-fallback{inset:auto;left:50%;top:50%;width:min(76%,620px);height:auto;aspect-ratio:1;transform:translate(-50%,-50%)}
+.seasonal-home .no-webgl .earth3d-fallback img{height:100%;object-fit:cover;clip-path:circle(50%)}
+.seasonal-home .brand{flex-shrink:0}
+.seasonal-home .site-header nav{min-width:0;margin-left:32px;flex-wrap:wrap;justify-content:flex-end;gap:10px 18px}
+.seasonal-home .site-header nav a{font-size:11px;white-space:nowrap}
+@media(max-width:1380px){
+  .seasonal-home .brand{position:relative;z-index:2}
+  .seasonal-home .menu-toggle{display:block;position:relative;z-index:2;margin-left:auto}
+  .seasonal-home .site-header nav{position:fixed;inset:0;height:calc(100dvh - 34px);margin:0;padding:96px 24px 28px;background:#090909;display:flex;flex-direction:column;flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:18px;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+  .seasonal-home .site-header nav.open{opacity:1;visibility:visible}
+  .seasonal-home .site-header nav a{font:400 22px/1.4 Georgia,serif;flex-shrink:0}
+  .seasonal-home .site-header .language-switcher{margin-left:12px}
+}
+@media(max-width:800px){.seasonal-home .site-header nav{height:calc(100dvh - 42px);padding-top:84px;gap:14px}}
+@media(max-height:650px){.seasonal-home .site-header nav{padding-top:80px;gap:10px}.seasonal-home .site-header nav a{font-size:19px}}
+:where(.christmas-reservation,.christmas-atlas-controls) :is(a,button,summary):focus-visible{outline:2px solid #e6cc98;outline-offset:6px}
+@media(max-width:1000px){.christmas-reservation-inner{gap:5vw}.christmas-reservation-copy h2{font-size:44px}}
+@media(max-width:760px){.christmas-reservation{padding:78px 24px}.christmas-reservation-inner{grid-template-columns:1fr;gap:45px}.christmas-artwork{max-width:440px;justify-self:center}.christmas-reservation-copy h2{font-size:49px}.christmas-lead{font-size:15px}.christmas-wish{font-size:21px}.christmas-flight{width:105px;height:41px}.christmas-atlas-controls{align-items:flex-start;flex-direction:column;gap:12px}.christmas-atlas-controls>span{font-size:17px}.christmas-atlas-controls button{font-size:9px;padding:10px 14px}.seasonal-hero-note{font-size:18px}.seasonal-hero-actions{gap:18px}.seasonal-hero-actions .button{max-width:100%;font-size:10px;line-height:1.7;padding:14px 18px}}
+@media(max-width:400px){.christmas-reservation-copy h2{font-size:42px}.christmas-album-facts>span+span{padding-left:0;border:0}.christmas-listen .button{width:100%;font-size:9px}.christmas-tracklist a{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.christmas-flight,.christmas-artwork>a{transition:none}}

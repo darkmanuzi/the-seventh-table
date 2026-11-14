@@ -182,6 +182,77 @@
   };
   Object.keys(V261).forEach(lang => Object.assign(T[lang] || {}, V261[lang]));
 
+  const CHRISTMAS_2026 = {
+  "de": {
+    "Christmas": "Weihnachten",
+    "Your Christmas table is ready.": "Ihr Weihnachtstisch ist bereit.",
+    "Discover the Christmas Edition": "Die Christmas Edition entdecken",
+    "A little Christmas magic →": "Ein wenig Weihnachtszauber →",
+    "A Seasonal Reservation": "Eine festliche Reservation",
+    "Now serving · Christmas 2026": "Jetzt serviert · Weihnachten 2026",
+    "Christmas at": "Weihnachten bei",
+    "Twelve soundtracks for candlelit dinners, long conversations and the quiet joy of being together.": "Zwölf Soundtracks für Dinner im Kerzenschein, lange Gespräche und die stille Freude am Zusammensein.",
+    "May every table be a place of warmth, peace and good company.": "Möge jeder Tisch ein Ort der Wärme, des Friedens und guter Gesellschaft sein.",
+    "12 tracks": "12 Titel",
+    "54 minutes": "54 Minuten",
+    "Released 13 November 2026": "Veröffentlicht am 13. November 2026",
+    "Listen to the Christmas Edition →": "Die Christmas Edition anhören →",
+    "Follow the Christmas journey →": "Der Weihnachtsreise folgen →",
+    "The twelve moments of Christmas": "Die zwölf Momente der Weihnachtszeit",
+    "A little Christmas magic.": "Ein wenig Weihnachtszauber.",
+    "A living atlas of the places behind the music. This season, a golden sleigh carries a little Christmas magic around the world. Explore a destination, then take a seat.": "Ein lebendiger Atlas der Orte hinter der Musik. In dieser Saison trägt ein goldener Schlitten ein wenig Weihnachtszauber um die Welt. Entdecken Sie ein Reiseziel und nehmen Sie Platz.",
+    "Christmas around the world": "Weihnachten rund um die Welt",
+    "Listen to the Christmas Edition": "Die Christmas Edition anhören",
+    "Choose a music platform": "Eine Musikplattform auswählen",
+    "The Seventh Table — Christmas Edition album cover": "The Seventh Table — Albumcover der Christmas Edition"
+  },
+  "fr": {
+    "Christmas": "Noël",
+    "Your Christmas table is ready.": "Votre table de Noël est prête.",
+    "Discover the Christmas Edition": "Découvrir la Christmas Edition",
+    "A little Christmas magic →": "Un peu de magie de Noël →",
+    "A Seasonal Reservation": "Une Reservation de fête",
+    "Now serving · Christmas 2026": "À l’écoute · Noël 2026",
+    "Christmas at": "Noël chez",
+    "Twelve soundtracks for candlelit dinners, long conversations and the quiet joy of being together.": "Douze bandes sonores pour les dîners aux chandelles, les longues conversations et le bonheur tranquille d’être ensemble.",
+    "May every table be a place of warmth, peace and good company.": "Que chaque table soit un lieu de chaleur, de paix et de convivialité.",
+    "12 tracks": "12 titres",
+    "54 minutes": "54 minutes",
+    "Released 13 November 2026": "Sorti le 13 novembre 2026",
+    "Listen to the Christmas Edition →": "Écouter la Christmas Edition →",
+    "Follow the Christmas journey →": "Suivre le voyage de Noël →",
+    "The twelve moments of Christmas": "Les douze moments de Noël",
+    "A little Christmas magic.": "Un peu de magie de Noël.",
+    "A living atlas of the places behind the music. This season, a golden sleigh carries a little Christmas magic around the world. Explore a destination, then take a seat.": "Un atlas vivant des lieux qui inspirent la musique. Cette saison, un traîneau doré emporte un peu de magie de Noël autour du monde. Explorez une destination, puis prenez place.",
+    "Christmas around the world": "Noël autour du monde",
+    "Listen to the Christmas Edition": "Écouter la Christmas Edition",
+    "Choose a music platform": "Choisir une plateforme musicale"
+  },
+  "es": {
+    "Christmas": "Navidad",
+    "Your Christmas table is ready.": "Su mesa de Navidad está lista.",
+    "Discover the Christmas Edition": "Descubrir la Christmas Edition",
+    "A little Christmas magic →": "Un poco de magia navideña →",
+    "A Seasonal Reservation": "Una Reservation festiva",
+    "Now serving · Christmas 2026": "Ya disponible · Navidad 2026",
+    "Christmas at": "Navidad en",
+    "Twelve soundtracks for candlelit dinners, long conversations and the quiet joy of being together.": "Doce bandas sonoras para cenas a la luz de las velas, largas conversaciones y la tranquila alegría de estar juntos.",
+    "May every table be a place of warmth, peace and good company.": "Que cada mesa sea un lugar de calidez, paz y buena compañía.",
+    "12 tracks": "12 temas",
+    "54 minutes": "54 minutos",
+    "Released 13 November 2026": "Publicado el 13 de noviembre de 2026",
+    "Listen to the Christmas Edition →": "Escuchar la Christmas Edition →",
+    "Follow the Christmas journey →": "Seguir el viaje de Navidad →",
+    "The twelve moments of Christmas": "Los doce momentos de Navidad",
+    "A little Christmas magic.": "Un poco de magia navideña.",
+    "A living atlas of the places behind the music. This season, a golden sleigh carries a little Christmas magic around the world. Explore a destination, then take a seat.": "Un atlas vivo de los lugares que inspiran la música. Esta temporada, un trineo dorado lleva un poco de magia navideña alrededor del mundo. Explore un destino y tome asiento.",
+    "Christmas around the world": "Navidad alrededor del mundo",
+    "Listen to the Christmas Edition": "Escuchar la Christmas Edition",
+    "Choose a music platform": "Elegir una plataforma musical"
+  }
+};
+  Object.keys(CHRISTMAS_2026).forEach(language => Object.assign(T[language], CHRISTMAS_2026[language]));
+
   function normaliseLanguage(value) {
     return String(value || '').trim().toLowerCase().split('-')[0];
   }
