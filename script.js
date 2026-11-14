@@ -622,7 +622,13 @@ if ('IntersectionObserver' in window && sections.length) {
     const size = resize();
     const rot = rotationMatrix(pitch,yaw);
     const model = model4FromRotation(rot);
-    const proj = perspective(38*Math.PI/180,size.aspect,0.1,20);
+    const baseScale = (size.height * 0.5) / Math.tan(38*Math.PI/360);
+    // Leave room for the seasonal orbit on narrow screens.
+    const scale = window.TST_CHRISTMAS_FLIGHT
+      ? Math.min(baseScale,size.width * .28 * Math.sqrt(3.05 * 3.05 - 1))
+      : baseScale;
+    const fieldOfView = 2 * Math.atan(size.height * .5 / scale);
+    const proj = perspective(fieldOfView,size.aspect,0.1,20);
     const mvp = multiply4(proj,multiply4(view,model));
 
     gl.clearColor(0,0,0,0);
@@ -640,7 +646,6 @@ if ('IntersectionObserver' in window && sections.length) {
     gl.uniform1i(uTexture,0);
     gl.drawElements(gl.TRIANGLES,indices.length,gl.UNSIGNED_SHORT,0);
 
-    const scale = (size.height * 0.5) / Math.tan(38*Math.PI/360);
     window.TST_CHRISTMAS_FLIGHT?.render({dt,rot,size,scale,dragging});
     markerElements.forEach(({data,element}) => {
       const p = transformPoint(data.lat,data.lon,rot);
